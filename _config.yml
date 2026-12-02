@@ -14,6 +14,10 @@ name                     : &name "Fernando Hidalgo Pineda"
 description              : &description "Doctoral student at the Max Planck Insitute for Astrophysics"
 url                      : https://fermentando.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
+wordmark:
+  top                    : "Fernando"
+  box                    : "Hidalgo Pineda"
+  sub                    : "Computational Astrophysics"
 repository               : "fermentando/Personal_webpage.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
@@ -27,6 +31,7 @@ author:
   bio              : "Doctoral student in Computational Astrophysics"
   location         : "Munich, Germany"
   employer         : "MPA"
+  employer_full    : "Max Planck Institute for Astrophysics"
   uri              : # URL
   email            : "fernando@mpa-garching.mpg.de" 
 

@@ -10,29 +10,39 @@ layout: compress
     {% include head.html %}
     {% include head/custom.html %}
   </head>
-  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script>
-  <body>
+  <body class="{% if page.home or layout.home %}is-home{% else %}is-inner{% endif %}">
 
     {% include browser-upgrade.html %}
-    {% include masthead.html %}
-    
-    <div class="page__hero" style="background-image: url('{{ page.hero_image | default: '/images/softcolours.jpg' }}');">
-      <div class="page__hero-overlay">
-        <h1>{{ page.title | default: '' }}</h1>
-      </div>
-    </div>
+    {% include cfa-header.html %}
 
+    {% if page.home or layout.home %}
+      {% comment %} Landing panel: one image, one statement {% endcomment %}
+      <section class="landing" style="background-image: url('{{ page.hero_image | default: '/images/hero-home.jpg' | prepend: base_path }}');">
+        <div class="landing__shade"></div>
+        <div class="landing__statement">
+          {% if page.hero_kicker %}<p class="landing__kicker">{{ page.hero_kicker }}</p>{% endif %}
+          <h1>{{ page.hero_title | default: page.title }}</h1>
+        </div>
+      </section>
+    {% elsif page.hero_image %}
+      {% comment %} Image banner only when a page asks for one {% endcomment %}
+      <section class="page-hero" style="background-image: url('{{ page.hero_image | prepend: base_path }}');">
+        <div class="page-hero__inner">
+          <h1>{{ page.hero_title | default: page.title }}</h1>
+        </div>
+      </section>
+    {% else %}
+      <section class="page-title">
+        <h1>{{ page.hero_title | default: page.title }}</h1>
+      </section>
+    {% endif %}
 
     {{ content }}
 
-    <div class="page__footer">
-      <footer>
-        {% include footer/custom.html %}
-        {% include footer.html %}
-      </footer>
-    </div>
+    {% include cfa-footer.html %}
 
     {% include scripts.html %}
+    <script src="{{ base_path }}/assets/js/cfa.js"></script>
 
   </body>
 </html>

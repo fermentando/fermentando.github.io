@@ -39,6 +39,6 @@ Although the positive impact of radiative cooling on cold cloud survival is well
 Magnetic draping forms a protective sheath that suppresses disruptive instabilities, and pairs with radiative cooling to extend lifetimes by at least a factor of ten over purely hydrodynamic or singly-cooled cases. The joint action not only boosts cloud acceleration (to several hundred km/s) but also maintains cloud integrity over multiple kiloparsecs, matching the distances and covering fractions observed in galaxy outflows. In essence, magnetic fields and cooling together enable robust cold cloud survival under conditions where prior theory was ambivalent.
 
 <figure style="flex: 1;">
-  <img src="/images/resized_example2.pdf" alt="ccsims with beta" style="width: 100%;" />
+  <img src="/images/magnetic_draping.png" alt="ccsims with beta" style="width: 100%;" />
   <figcaption style="text-align: center !important;">Figure 3: Galactic outflow interacting with cold gas clouds with different magnetic field strengths, decreasing from top to bottom.</figcaption>
 </figure>

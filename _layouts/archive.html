@@ -2,34 +2,20 @@
 layout: default
 ---
 
-{% if page.header.overlay_color or page.header.overlay_image or page.header.image %}
-  {% include page__hero.html %}
-{% endif %}
-
-{% if page.url != "/" and site.breadcrumbs %}
-  {% unless paginator %}
-    {% include breadcrumbs.html %}
-  {% endunless %}
-{% endif %}
-
-<div id="main" role="main">
-  {% include sidebar.html %}
-
-  <div class="archive">
-    {% unless page.header.overlay_color or page.header.overlay_image %}
-
-    {% endunless %}
-    <div style="font-size: 16px;">
+<div id="main" class="layout-split" role="main">
+  <article class="page archive">
+    <section class="page__content">
       {{ content }}
-    </div>
-  </div>
+    </section>
+  </article>
+
+  {% include sidebar.html %}
 </div>
 
 {% if page.math %}
-<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script>
 <script>
   window.addEventListener('load', () => {
-    if (window.MathJax) {
+    if (window.MathJax && MathJax.typesetPromise) {
       MathJax.typesetPromise();
     }
   });

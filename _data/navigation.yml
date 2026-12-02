@@ -14,4 +14,5 @@ main:
     
   - title: "CV"
     url: "/files/HidalgoPinedaCV.pdf"
+    button: true
     

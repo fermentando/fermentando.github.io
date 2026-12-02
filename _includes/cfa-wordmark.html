@@ -1,0 +1,12 @@
+{% include base_path %}
+{% comment %}
+  Boxed wordmark in the style of a research-institute logotype.
+  include.variant: "inline" (header bar)
+{% endcomment %}
+<a class="wordmark wordmark--{{ include.variant | default: 'inline' }}" href="{{ base_path }}/" aria-label="{{ site.title }}, home">
+  <span class="wordmark__top">{{ site.wordmark.top | default: 'Fernando' }}</span>
+  <span class="wordmark__main">
+    <span class="wordmark__box">{{ site.wordmark.box | default: 'Hidalgo Pineda' }}</span>
+    <span class="wordmark__sub">{{ site.wordmark.sub | default: 'Computational Astrophysics' }}</span>
+  </span>
+</a>
